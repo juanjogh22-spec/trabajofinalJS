@@ -1,0 +1,142 @@
+[
+    {
+    "id": 1,
+    "nombre": "Camiseta Argentina 2026",
+    "categoria": "camisetas",
+    "precio": 89.99,
+    "descripcion": "Camiseta oficial de la selección argentina, campeona del mundo.",
+    "imagen": "https://media.c5n.com/p/5e0910bbd230d355a07958946b496ed4/adjuntos/326/imagenes/000/337/0000337383/790x0/smart/camiseta-seleccion-2.jpeg",
+    "stock": 15,
+    "tallas": ["S", "M", "L", "XL"]
+    },
+    {
+    "id": 2,
+    "nombre": "Camiseta Brasil 2026",
+    "categoria": "camisetas",
+    "precio": 84.99,
+    "descripcion": "Camiseta oficial de la verdeamarela, edición especial.",
+    "imagen": "https://shop.deporforas.com/wp-content/uploads/2025/12/camiseta-brasil-mundial-2026-alternativa-001-e1766331004650.jpg",
+    "stock": 12,
+    "tallas": ["S", "M", "L", "XL"]
+    },
+    {
+    "id": 3,
+    "nombre": "Camiseta Real Madrid 2026",
+    "categoria": "camisetas",
+    "precio": 94.99,
+    "descripcion": "Camiseta local del Real Madrid, temporada 2025/26.",
+    "imagen": "https://shop.deporforas.com/wp-content/uploads/2025/03/camiseta-real-madrid-2025-2026-1-002.jpg",
+    "stock": 8,
+    "tallas": ["S", "M", "L", "XL", "XXL"]
+    },
+    {
+    "id": 4,
+    "nombre": "Camiseta Barcelona 2026",
+    "categoria": "camisetas",
+    "precio": 94.99,
+    "descripcion": "Camiseta local del FC Barcelona con el nuevo diseño.",
+    "imagen": "https://shop.deporforas.com/wp-content/uploads/2025/07/camiseta-fc-barcelona-2025-2026-titular-001.jpg",
+    "stock": 10,
+    "tallas": ["S", "M", "L", "XL"]
+    },
+    {
+    "id": 5,
+    "nombre": "Guayos Nike Mercurial",
+    "categoria": "guayos",
+    "precio": 149.99,
+    "descripcion": "Velocidad y control en cada toque. Suela FG para terreno firme.",
+    "imagen": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/88c36b8b-d410-4974-807b-86277e4181b4/ZM+VAPOR+16+ELITE+FG.png",
+    "stock": 6,
+    "tallas": ["38", "39", "40", "41", "42", "43", "44"]
+    },
+    {
+    "id": 6,
+    "nombre": "Guayos Adidas Predator",
+    "categoria": "guayos",
+    "precio": 139.99,
+    "descripcion": "Diseño clásico con tecnología moderna, presición y comodidad.",
+    "imagen": "https://assets.adidas.com/images/w_1880,f_auto,q_auto/70a92d5747b04e20936a900a35f4fe69_9366/ID8966_HM1.jpg",
+    "stock": 9,
+    "tallas": ["38", "39", "40", "41", "42", "43", "44"]
+    },
+    {
+    "id": 7,
+    "nombre": "Guayos Puma Future Neymar JR",
+    "categoria": "guayos",
+    "precio": 159.99,
+    "descripcion": "Diseño inspirado en el astro brasileño y en su magia.",
+    "imagen": "https://cdnx.jumpseller.com/portel1te/image/47651095/715b774a.jpg?1713049223",
+    "stock": 7,
+    "tallas": ["39", "40", "41", "42", "43"]
+    },
+    {
+    "id": 8,
+    "nombre": "Balón Adidas TRIONDA",
+    "categoria": "balones",
+    "precio": 69.99,
+    "descripcion": "Balón oficial para el mundial, certificado FIFA.",
+    "imagen": "https://media.admagazine.com/photos/68efd95d7a6520eac0a2ce11/master/w_1600%2Cc_limit/Trionda.jpg",
+    "stock": 20,
+    "tallas": ["Talla 5"]
+    },
+    {
+    "id": 9,
+    "nombre": "Balón Champions League",
+    "categoria": "balones",
+    "precio": 74.99,
+    "descripcion": "Balón oficial del balón de la UEFA Champions League.",
+    "imagen": "https://www.futbolemotion.com/imagesarticulos/267235/750/balon-adidas-champions-league-2025-2026-wettbewerb-blanco-0.webp",
+    "stock": 14,
+    "tallas": ["Talla 5"]
+    },
+    {
+    "id": 10,
+    "nombre": "Balón Nike Flight Premier League",
+    "categoria": "balones",
+    "precio": 69.99,
+    "descripcion": "Un balón con estilo retro pero toda la tecnología actual.",
+    "imagen": "https://static.mercadonegro.pe/wp-content/uploads/2025/02/19122144/WhatsApp-Image-2025-02-19-at-12.19.05-1.jpeg",
+    "stock": 25,
+    "tallas": ["Talla 4", "Talla 5"]
+    },
+    {
+    "id": 11,
+    "nombre": "Medias de Fútbol antideslizantes",
+    "categoria": "accesorios",
+    "precio": 12.99,
+    "descripcion": "Medias profesionales anti-ampollas.",
+    "imagen": "https://dasock.com.uy/wp-content/uploads/2021/06/Futbol-Blanca-1200x1200.jpg",
+    "stock": 30,
+    "tallas": ["S", "M", "L"]
+    },
+    {
+    "id": 12,
+    "nombre": "Canilleras Nike Charge",
+    "categoria": "accesorios",
+    "precio": 19.99,
+    "descripcion": "Protección ligera y cómoda. Diseño aerodinámico.",
+    "imagen": "https://nikeclprod.vtexassets.com/arquivos/ids/1101043-800-800?v=638635047886500000&width=800&height=800&aspect=true",
+    "stock": 18,
+    "tallas": ["S", "M", "L", "XL"]
+    },
+    {
+    "id": 13,
+    "nombre": "Guantes de Portero Predator",
+    "categoria": "accesorios",
+    "precio": 44.99,
+    "descripcion": "Máximo agarre en todas las condiciones.",
+    "imagen": "https://images.prodirectsport.com/ProductImages/Main/1036563_Main_2037460.jpg",
+    "stock": 11,
+    "tallas": ["7", "8", "9", "10", "11"]
+    },
+    {
+    "id": 14,
+    "nombre": "Guantes de portero Dynamic Fit Nike",
+    "categoria": "accesorios",
+    "precio": 44.99,
+    "descripcion": "Comodidad y protección en las mejores manos.",
+    "imagen": "https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco/5f8c0d2f-1798-42a7-ba80-a674b7c6208a/NK+GK+DYNAMIC+FIT+-+FA25.png",
+    "stock": 16,
+    "tallas": ["7", "8", "9", "10", "11"]
+    }
+]

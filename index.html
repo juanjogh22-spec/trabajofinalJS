@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>GoalZone | Tu Tienda de Fútbol</title>
+
+<!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+<!-- Toastify CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css" />
+
+<!-- Estilos -->
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- HEADER -->
+    <header class="header" id="header">
+    <div class="header__brand">
+    <span class="header__logo">⚽</span>
+    <h1 class="header__title">GOAL<span>ZONE</span></h1>
+    </div>
+
+    <nav class="header__nav" id="mainNav">
+    <button class="nav__btn active" data-section="tienda">Tienda</button>
+    <button class="nav__btn" data-section="historial">Historial</button>
+    </nav>
+
+    <div class="header__actions">
+    <button class="cart-btn" id="cartBtn" aria-label="Abrir carrito">
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span class="cart-btn__badge" id="cartBadge">0</span>
+    </button>
+    </div>
+    </header>
+
+<!-- HERO -->
+<section class="hero" id="heroSection">
+    <div class="hero__content">
+    <p class="hero__tagline">Nueva Temporada 2026</p>
+    <h2 class="hero__headline">JUEGA<br/><em>AL MÁXIMO</em></h2>
+    <p class="hero__sub">Camisetas, guayos, balones y accesorios de las mejores marcas del mundo.</p>
+    <button class="hero__cta" id="heroCta">Ver productos</button>
+    </div>
+    <div class="hero__visual">
+    <div class="hero__ball">⚽</div>
+    <div class="hero__ring ring--1"></div>
+    <div class="hero__ring ring--2"></div>
+    <div class="hero__ring ring--3"></div>
+    </div>
+</section>
+
+<!-- MAIN -->
+<main class="main" id="mainContent">
+
+    <!-- SECCIÓN: TIENDA -->
+    <section class="section" id="sectionTienda">
+    <div class="section__header">
+        <h2 class="section__title">Todos los productos</h2>
+        <div class="section__controls">
+        <!-- Búsqueda -->
+        <div class="search-box">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="text" id="searchInput" class="search-box__input" placeholder="Buscar producto..." />
+            </div>
+        <!-- Ordenar -->
+            <select class="select-sort" id="sortSelect">
+            <option value="default">Ordenar por</option>
+            <option value="precio-asc">Precio: menor a mayor</option>
+            <option value="precio-desc">Precio: mayor a menor</option>
+            <option value="nombre-asc">Nombre A-Z</option>
+        </select>
+        </div>
+    </div>
+
+    <!-- Filtros de categoría -->
+    <div class="filters" id="filterContainer">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="camisetas">Camisetas</button>
+        <button class="filter-btn" data-filter="guayos">Guayos</button>
+        <button class="filter-btn" data-filter="balones">Balones</button>
+        <button class="filter-btn" data-filter="accesorios">Accesorios</button>
+    </div>
+
+    <!-- Grid de productos -->
+    <div class="products-grid" id="productsGrid">
+        <!-- Los productos se renderizan dinámicamente con JS -->
+        <div class="loading-state" id="loadingState">
+        <div class="spinner"></div>
+        <p>Cargando productos...</p>
+        </div>
+    </div>
+    </section>
+
+    <!-- SECCIÓN: HISTORIAL -->
+    <section class="section hidden" id="sectionHistorial">
+    <div class="section__header">
+        <h2 class="section__title">Historial de pedidos</h2>
+        <button class="btn-outline" id="clearHistoryBtn">Limpiar historial</button>
+        </div>
+        <div class="orders-list" id="ordersList">
+        <!-- Se renderiza dinámicamente -->
+        </div>
+    </section>
+    </main>
+
+<!-- MODAL: CARRITO -->
+    <div class="modal-overlay hidden" id="cartModal">
+    <div class="modal cart-modal">
+    <div class="modal__header">
+        <h2 class="modal__title">Tu carrito</h2>
+        <button class="modal__close" id="closeCartBtn" aria-label="Cerrar carrito">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+        <!-- Items se renderizan dinámicamente -->
+        </div>
+        <div class="cart-footer" id="cartFooter">
+        <div class="cart-total">
+        <span>Total:</span>
+        <span class="cart-total__price" id="cartTotal">$0.00</span>
+        </div>
+        <button class="btn-primary full-width" id="checkoutBtn">Finalizar compra</button>
+    </div>
+    <div class="cart-empty hidden" id="cartEmpty">
+        <span class="cart-empty__icon">🛒</span>
+        <p>Tu carrito está vacío</p>
+        </div>
+    </div>
+    </div>
+
+<!-- MODAL: DETALLE PRODUCTO -->
+    <div class="modal-overlay hidden" id="productModal">
+    <div class="modal product-modal">
+    <button class="modal__close" id="closeProductBtn" aria-label="Cerrar detalle">✕</button>
+    <div class="product-detail" id="productDetail">
+        <!-- Se renderiza dinámicamente -->
+    </div>
+    </div>
+</div>
+
+<!-- MODAL: CHECKOUT -->
+    <div class="modal-overlay hidden" id="checkoutModal">
+    <div class="modal checkout-modal">
+    <div class="modal__header">
+        <h2 class="modal__title">Finalizar compra</h2>
+        <button class="modal__close" id="closeCheckoutBtn" aria-label="Cerrar checkout">✕</button>
+        </div>
+        <div class="checkout-form" id="checkoutForm">
+        <div class="form-group">
+        <label class="form-label" for="inputNombre">Nombre completo</label>
+        <input type="text" id="inputNombre" class="form-input" placeholder="Juan Pérez" />
+        </div>
+        <div class="form-group">
+        <label class="form-label" for="inputEmail">Correo electrónico</label>
+        <input type="email" id="inputEmail" class="form-input" placeholder="juan@email.com" />
+        </div>
+        <div class="form-group">
+        <label class="form-label" for="inputDireccion">Dirección de envío</label>
+        <input type="text" id="inputDireccion" class="form-input" placeholder="Calle 123, Ciudad" />
+        </div>
+        <div class="form-group">
+        <label class="form-label" for="inputTarjeta">Número de tarjeta</label>
+        <input type="text" id="inputTarjeta" class="form-input" placeholder="1234 5678 9012 3456" maxlength="19" />
+        </div>
+        <div class="form-row">
+        <div class="form-group">
+            <label class="form-label" for="inputVencimiento">Vencimiento</label>
+            <input type="text" id="inputVencimiento" class="form-input" placeholder="MM/AA" maxlength="5" />
+        </div>
+        <div class="form-group">
+            <label class="form-label" for="inputCvv">CVV</label>
+            <input type="text" id="inputCvv" class="form-input" placeholder="123" maxlength="3" />
+        </div>
+        </div>
+
+        <!-- Resumen del pedido -->
+        <div class="order-summary" id="orderSummary">
+        <!-- Se llena dinámicamente -->
+        </div>
+
+        <button class="btn-primary full-width" id="confirmOrderBtn">Confirmar pedido</button>
+    </div>
+    </div>
+</div>
+
+<!-- Toastify JS -->
+<script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+<!-- App JS -->
+<script src="app.js"></script>
+</body>
+</html>
